@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bobby Reedy | Data &amp; Analytics</title>
+<title>Bobby Reedy | Analytics Projects</title>
 <meta name="description" content="Analytics portfolio of Bobby Reedy: SQL, Power BI, Python, and live public-data notebooks.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,6 +43,7 @@
   section{padding:3.5rem 0 1rem}
   h2{font:600 1.8rem/1.15 var(--serif);margin:0 0 1.5rem;letter-spacing:-.01em}
   .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem}
+  .note{margin:1.25rem 0 0;font-size:.82rem;color:var(--muted);max-width:44rem}
   .card{background:var(--card);border:1px solid var(--rule);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .15s,border-color .15s}
   .card:hover{border-color:#B9C2D0;box-shadow:0 6px 18px rgba(15,24,38,.08)}
   .thumb{display:block;aspect-ratio:3/2;background:#EDF0F4;border-bottom:1px solid var(--rule);overflow:hidden}
@@ -70,7 +71,8 @@
   footer a:hover{text-decoration:underline}
 
   @media (max-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}}
-  @media (max-width:820px){.grid{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr;gap:1.5rem}.bar nav a:not(.cta){display:none}.hero{padding:3rem 0}}
+  @media (max-width:820px){.grid{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr;gap:1.5rem}.bar nav{gap:1rem;font-size:.85rem}.hero{padding:3rem 0}}
+  @media (max-width:520px){.brand{font-size:1.05rem}.bar nav{gap:.75rem;font-size:.8rem}.bar nav .cta{padding:.3rem .6rem}}
   @media (max-width:520px){.grid{grid-template-columns:1fr}}
 </style>
 </head>
@@ -82,16 +84,16 @@
     <nav>
       <a href="#work">Work</a>
       <a href="#about">About</a>
-      <a href="https://www.linkedin.com/in/bobbyreedy/">LinkedIn</a>
-      <a class="cta" href="RESUME_LINK.pdf">Resume</a>
+      <a href="https://github.com/robertmreedy">GitHub</a>
+      <a class="cta" href="https://www.linkedin.com/in/bobbyreedy/">LinkedIn</a>
     </nav>
   </div>
 </div>
 
 <header class="hero">
   <div class="wrap">
-    <h1>Data and analytics, from enterprise media to federal disaster response</h1>
-    <p>Seven years building reporting that leaders use to allocate budgets and resources, with SQL, Power BI, Python, and live notebooks on public data. Based in Denver.</p>
+    <h1>Analytics projects built on public data</h1>
+    <p>Live notebooks on markets, housing, and labor data, built with SQL, Python, and Power BI. Seven years of reporting experience across enterprise media and federal disaster response. Based in Denver.</p>
     <div class="row">
       <a class="btn primary" href="#work">See the work</a>
       <a class="btn ghost" href="mailto:robertmreedy@gmail.com">Get in touch</a>
@@ -101,15 +103,16 @@
 
 <main class="wrap">
   <section id="work">
-    <h2>Notebooks and Dashboards</h2>
+    <h2>Projects</h2>
     <div class="grid" id="grid"></div>
+    <p class="note">Projects are for informational and analytical purposes only and are not investment advice.</p>
   </section>
 
   <section id="about">
     <div class="about">
       <div>
         <h3>Experience</h3>
-        <p><b>Recruitics, Client Director.</b> Lead enterprise programs with $5M+ in annual media budgets. Built SQL and Tableau reporting for Fortune 500 clients.</p>
+        <p><b>Recruitics, Client Director.</b> Lead enterprise programs with $6M+ in annual media budgets and ~$500K managed in SaaS ARR. Built SQL and Tableau reporting for Fortune 500 clients.</p>
         <p><b>FEMA Region 8, Program Analyst.</b> Built the Region 8 Recovery Deployment Dashboard in Power BI, adopted by the Regional Administrator, and briefed the FEMA Administrator on regional disaster trends.</p>
         <p><b>University of Colorado Boulder.</b> B.A. Political Science, Statistics emphasis, 3.76 GPA, magna cum laude.</p>
       </div>
@@ -130,14 +133,14 @@
 <script>
   // Edit this list to add or change projects. Screenshots go in the images/ folder.
   var projects = [
+    {t:"S&P 500 Sector Performance", d:"Sector performance across the S&P 500, refreshed daily by an automated pipeline.", s:"Python, GitHub Actions, Observable, Yahoo Finance data", img:"images/sector-stock.png", nb:"https://observablehq.com/@robertmreedy/stock-sector-performance", code:"https://github.com/robertmreedy/SP-500-Sector-Performance"},
+    {t:"AI Stock Performance", d:"AI-related stocks grouped by segment and tracked against the S&P 500.", s:"Observable, Yahoo Finance data", img:"images/ai-stocks.png", nb:"https://observablehq.com/@robertmreedy/ai-stock-performance", code:"https://github.com/robertmreedy/AI-Stock-Groups"},
     {t:"Indeed Hiring Lab - Job Postings Tracker", d:"Indeed job posting trends across sector and geography, with BLS JOLTS data.", s:"Python, GitHub Actions, Observable, Indeed data", img:"images/indeed-tracker.png", nb:"https://observablehq.com/@robertmreedy/indeed-hiring-lab-job-postings-tracker", code:"https://github.com/robertmreedy/FRED_JOLTS_JOB_OPENINGS"},
-    {t:"Zillow Metro Home Price Comparison", d:"Home price growth across all US cities against the US average.", s:"Observable, Zillow data", img:"images/colorado-home-prices.png", nb:"https://observablehq.com/@robertmreedy/colorado-metro-home-price-comparison", code:""},
-    {t:"AI Stock Performance", d:"AI Stock performance across various sectors against the S&P 500", s:"Observable, Yahoo Finance data", img:"images/ai-stock.png", nb:"https://observablehq.com/@robertmreedy/ai-stock-performance", code:"https://github.com/robertmreedy/AI-Stock-Groups"},
-    {t:"S&P 500 Sector Performance", d:"Sector performance across the S&P 500, refreshed daily by an automated pipeline.", s:"Python, GitHub Actions, Observable, Yahoo Finance data", img:"images/sp500.png", nb:"https://observablehq.com/@robertmreedy/stock-sector-performance", code:"https://github.com/robertmreedy/SP-500-Sector-Performance"},
-    {t:"Pokémon TCG: Price History", d:"Monthly price trends for vintage Pokémon cards across various sets with PriceCharting data.", s:"Python, GitHub Actions, Observable", img:"images/pokemon-set.png", nb:"https://observablehq.com/@robertmreedy/pokemon-tcg-price-history-by-set", code:"https://github.com/robertmreedy/Pokemon-Card-Price-Scrape"},
     {t:"Zillow Home Price Forecast Dashboard", d:"Forecasted home price change by metro area, mapped nationwide.", s:"Observable, Zillow data", img:"images/zillow-forecast.png", nb:"https://observablehq.com/@robertmreedy/zillow-home-price-forecast-dashboard", code:""},
-    {t:"Excess Mortality in the US during the COVID-19 Pandemic", d:"Weekly excess deaths in the US during the COVID-19 pandemic.", s:"Observable, market data", img:"images/excess-deaths.png", nb:"https://observablehq.com/@robertmreedy/excess-mortality-in-the-us-during-the-covid-19-pandemic", code:""},
-    {t:"2024 Presidential Election: Betting Markets", d:"Betting market odds by state and the implied Electoral College margin.", s:"Observable, market data", img:"images/election-betting.png", nb:"https://observablehq.com/@robertmreedy/2024-presidential-election-forecasts", code:""}
+    {t:"Zillow Metro Home Price Comparison", d:"Home price growth across all US cities against the US average.", s:"Observable, Zillow data", img:"images/colorado-home-prices.png", nb:"https://observablehq.com/@robertmreedy/colorado-metro-home-price-comparison", code:""},
+    {t:"2024 Presidential Election Forecasts", d:"Presidential election odds by state across various election forecasts.", s:"Observable, forecast data", img:"images/2024-forecast.png", nb:"https://observablehq.com/@robertmreedy/2024-presidential-election-forecasts", code:""},
+    {t:"Excess Mortality in the US during the COVID-19 Pandemic", d:"Weekly excess deaths in the US during the COVID-19 pandemic.", s:"Observable, CDC data", img:"images/excess-deaths.png", nb:"https://observablehq.com/@robertmreedy/excess-mortality-in-the-us-during-the-covid-19-pandemic", code:""},
+    {t:"Pokémon TCG: Price History", d:"Monthly price trends for vintage Pokémon cards across various sets with PriceCharting data.", s:"Python, GitHub Actions, Observable", img:"images/pokemon-set.png", nb:"https://observablehq.com/@robertmreedy/pokemon-tcg-price-history-by-set", code:"https://github.com/robertmreedy/Pokemon-Card-Price-Scrape"}
   ];
   function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;");}
   document.getElementById("grid").innerHTML = projects.map(function(p){
